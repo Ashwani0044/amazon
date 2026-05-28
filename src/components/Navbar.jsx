@@ -89,8 +89,8 @@ export const Navbar = () => {
           </button>
           
           <Link to="/" onClick={handleLogoClick} className="flex items-center gap-1 group">
-            <span className="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-amber-400 via-amber-300 to-orange-400 bg-clip-text text-transparent">
-              AmaZone
+            <span className="text-2xl font-extrabold tracking-tight bg-linear-to-r from-amber-400 via-amber-300 to-orange-400 bg-clip-text text-transparent">
+              Amazon
             </span>
             <span className="h-2 w-2 rounded-full bg-amber-400 group-hover:scale-150 transition-transform duration-300"></span>
           </Link>
@@ -108,7 +108,7 @@ export const Navbar = () => {
         {}
         <form 
           onSubmit={handleSearchSubmit} 
-          className="flex-grow max-w-2xl relative hidden md:flex items-stretch h-10 rounded-lg overflow-hidden bg-white text-slate-800 focus-within:ring-2 focus-within:ring-amber-400"
+          className="grow max-w-2xl relative hidden md:flex items-stretch h-10 rounded-lg overflow-hidden bg-white text-slate-800 focus-within:ring-2 focus-within:ring-amber-400"
           ref={suggestionRef}
         >
           <input
@@ -146,7 +146,7 @@ export const Navbar = () => {
                     className="flex items-center gap-3 px-4 py-2 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer transition-colors border-b border-slate-100 dark:border-slate-800 last:border-b-0"
                   >
                     <img src={p.image} alt={p.title} className="w-8 h-8 object-cover rounded-md" />
-                    <div className="flex-grow">
+                    <div className="grow">
                       <p className="text-xs font-semibold truncate">{p.title}</p>
                       <p className="text-[10px] text-slate-500 dark:text-slate-400">{p.category} • ${p.price.toFixed(2)}</p>
                     </div>
@@ -275,7 +275,7 @@ export const Navbar = () => {
               className="fixed top-0 left-0 bottom-0 w-72 bg-slate-900 text-slate-100 z-50 p-6 flex flex-col gap-6 shadow-2xl lg:hidden"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xl font-bold bg-gradient-to-r from-amber-400 to-orange-400 bg-clip-text text-transparent">AmaZone Options</span>
+                <span className="text-xl font-bold bg-linear-to-r from-amber-400 to-orange-400 bg-clip-text text-transparent">AmaZone Options</span>
                 <button 
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="text-2xl hover:text-amber-400 p-1 cursor-pointer"
